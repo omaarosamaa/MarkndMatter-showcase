@@ -22,10 +22,7 @@ Screenshots coming soon.
 
 ## 🌐 Live Website
 
-[Visit Mark & Matter Website](https://www.markandmatter.agency/)
-
-Explore the live website and experience its design,
-features, and responsive layouts.
+[Visit Mark & Matter](https://www.markandmatter.agency/)
 
 ## 👨‍💻 Developer
 
